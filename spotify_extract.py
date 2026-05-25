@@ -1,7 +1,6 @@
 import spotipy
 import json
 import os
-import pandas as pd
 from dotenv import load_dotenv
 import boto3
 from datetime import datetime
